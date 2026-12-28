@@ -1,0 +1,13 @@
+{
+  "name": "EchoMusic 音乐下载器插件源",
+  "homepage": "https://github.com/ZHAOSHANHE33/echo-music-downloader",
+  "plugins": [
+    {
+      "id": "echo-music-downloader",
+      "path": "echo-music-downloader",
+      "repo": "https://github.com/ZHAOSHANHE33/echo-music-downloader",
+      "homepage": "https://github.com/ZHAOSHANHE33/echo-music-downloader/tree/main/echo-music-downloader",
+      "tags": ["download", "tools", "下载", "歌词", "音质", "mp3"]
+    }
+  ]
+}

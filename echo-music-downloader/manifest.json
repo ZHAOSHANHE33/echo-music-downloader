@@ -1,0 +1,18 @@
+{
+  "id": "echo-music-downloader",
+  "name": "音乐下载器",
+  "version": "1.0.0",
+  "description": "下载正在播放或选中的歌曲：按账号可选 128K / 320K MP3 或无损 FLAC，无权限自动降级，并附带 .lrc 歌词与封面。基于 EchoMusic 官方下载引擎，带进度、暂停、续传、取消与下载记录。",
+  "author": "本鲸",
+  "icon": "icon.svg",
+  "main": "index.js",
+  "tags": ["download", "tools"],
+  "capabilities": {
+    "downloads": true,
+    "localFiles": true,
+    "kugouApi": true
+  },
+  "requires": {
+    "echoMusicVersion": ">=2.3.2-beta.10"
+  }
+}

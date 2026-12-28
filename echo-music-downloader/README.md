@@ -7,6 +7,18 @@ EchoMusic 插件：下载当前正在播放（或右键选中）的歌曲，按�
 
 ## 安装
 
+### 方式一：在线插件源（推荐）
+
+在 EchoMusic「插件管理」→ 插件源里添加：
+
+```text
+https://github.com/ZHAOSHANHE33/echo-music-downloader
+```
+
+刷新在线插件列表后，找到「音乐下载器」点安装即可，后续更新直接刷新插件源。
+
+### 方式二：本地手动安装
+
 把整个 `echo-music-downloader` 文件夹放进 EchoMusic 的本地插件目录：
 
 1. EchoMusic 打开「插件管理」→「打开目录」；
